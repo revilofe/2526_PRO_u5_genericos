@@ -1,7 +1,7 @@
 # Ejercicio: Genéricos e Iteradores (Pila + reverse)
 
 ## Objetivo
-Practicar **genéricos** en Kotlin creando una estructura de datos reutilizable (`Pila<T>`) y aplicándola para invertir listas mediante una función genérica `reverse`.
+Practicar **genéricos** en Kotlin creando una estructura de datos reutilizable (`Pila....`) y aplicándola para invertir listas mediante una función genérica `reverse`.
 
 ## Enunciado (con apoyo visual)
 
@@ -14,9 +14,9 @@ Las operaciones que se realizan con la pila siguen la política **LIFO** (Last I
 ## Requisitos
 El ejercicio consta de 2 partes:
 
-1. Crear una clase `Pila<T>`:
+1. Crear una clase `Pila....`:
    - Debe funcionar con **cualquier tipo** gracias a genéricos.
-   - Debe estar implementada internamente con una lista (`MutableList<T>` o similar).
+   - Piensa como debe estar implementada internamente la pila para que las operaciones sean eficientes (pista: la parte superior de la pila debe ser el final de la lista).
    - Operaciones mínimas:
      - `push(elemento)`: apilar (insertar).
      - `pop()`: desapilar (eliminar y devolver el tope).
@@ -31,7 +31,7 @@ El ejercicio consta de 2 partes:
    - Devuelve una nueva lista con los elementos en orden inverso.
    - **Obligatorio**:
      - Recorrer la lista usando `Iterator`.
-     - Usar la clase `Pila<T>` para invertir el orden.
+     - Usar la clase `Pila...` para invertir el orden.
 
 ## Código de prueba (referencia)
 El siguiente ejemplo debe imprimir `Correcto` y la lista invertida:
